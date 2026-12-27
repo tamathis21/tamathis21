@@ -1,4 +1,4 @@
-<h1>Hi, I'm Tasha! <br/><a href="https://github.com/tasha-mathis">Software Developer</a>, <a href="https://www.linkedin.com/in/tasha-mathis/">Transitioning to Cybersecurity</a></h1>
+<h1>Hi, I'm Tasha! <br/><a href="https://github.com/tasha-mathis">Software Developer</a>, <a href="https://www.linkedin.com/in/tasha-mathis/">Transitioning to Cybersecurity, pursuing Security+</a></h1>
 
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
