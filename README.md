@@ -3,7 +3,7 @@
 <h2>👨‍💻 Cybersecurity Projects:</h2>
 
 - <b>Active Directory practice</b>
-  - [Active Directory Home Lab](https://github.com/joshmadakor1/Algorithms-Practice)
+  - [Phishing Investigation Lab](https://github.com/tamathis21/PhishingInvestigationLab/tree/main)
 - <b>SOC Lab practice</b>
   - [SOC Lab](https://github.com/joshmadakor1/Jwipe.PowerShell)
 
