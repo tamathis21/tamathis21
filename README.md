@@ -1,7 +1,21 @@
-## Hi there 👋
+<h1>Hi, I'm Tasha! <br/><a href="https://github.com/tasha-mathis">Software Developer</a>, <a href="https://www.linkedin.com/in/tasha-mathis/">Transitioning to Cybersecurity</a></h1>
+
+<h2>👨‍💻 Cybersecurity Projects:</h2>
+
+- <b>Active Directory practice</b>
+  - [Active Directory Home Lab](https://github.com/joshmadakor1/Algorithms-Practice)
+- <b>SOC Lab practice</b>
+  - [SOC Lab](https://github.com/joshmadakor1/Jwipe.PowerShell)
+
+
+<h2> 🤳 Connect with me:</h2>
+
+[<img align="left" alt="TashaMathis | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+
+[linkedin]: https://linkedin.com/in/tasha-mathis
 
 <!--
-**tamathis21/tamathis21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
